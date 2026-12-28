@@ -1,0 +1,29 @@
+Cisco-ThingQbator-Week1/
+│
+├── README.md
+│
+├── Day1_Baseline/
+│   └── baseline_assessment.txt
+│
+├── Day2_Tools_and_Safety/
+│   └── tools_and_lab_safety.txt
+│
+├── Day3_Computing_Basics/
+│   ├── hardware_basics.txt
+│   ├── operating_systems.txt
+│   └── files_and_folders.txt
+│
+├── Day4_Command_Line/
+│   └── command_line_practice.txt
+│
+├── Day5_Project_Log/
+│   └── week1_project_log.txt
+│
+├── Screenshots/
+│   ├── baseline_assessment.png
+│   ├── tools_setup.png
+│   ├── hardware_learning.png
+│   ├── command_line_practice.png
+│   └── project_log.png
+│
+└── Week1_Learning_Report.pdf
